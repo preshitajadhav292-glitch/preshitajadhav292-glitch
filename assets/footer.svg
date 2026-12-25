@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="90" viewBox="0 0 1000 90" role="img" aria-label="Always learning, building, and improving.">
+  <defs><pattern id="perf" width="40" height="20" patternUnits="userSpaceOnUse"><rect x="12" y="4" width="16" height="12" rx="3" fill="#05070b"/></pattern></defs>
+  <style>
+    .t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .strip{animation:roll 4s linear infinite}
+    @keyframes roll{from{transform:translateX(0)}to{transform:translateX(-40px)}}
+    .fade{animation:f 4s ease-in-out infinite}
+    @keyframes f{50%{opacity:.55}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="1000" height="90" fill="#05070b"/>
+  <rect y="0" width="1000" height="20" fill="#161b22"/><rect y="70" width="1000" height="20" fill="#161b22"/>
+  <g class="strip"><rect width="1040" height="20" fill="url(#perf)"/></g>
+  <g class="strip"><rect y="70" width="1040" height="20" fill="url(#perf)"/></g>
+  <text class="t fade" x="500" y="51" text-anchor="middle" font-size="16" fill="#8b949e">Always learning, building, and improving.  ·  THE END (for now)</text>
+</svg>

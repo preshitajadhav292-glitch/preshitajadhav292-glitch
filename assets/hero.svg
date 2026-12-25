@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Preshita Jadhav. Computer Engineering student building toward DevOps and Cloud.">
+  <defs>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee">
+        <animate attributeName="stop-color" values="#22d3ee;#a78bfa;#f472b6;#22d3ee" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#f472b6">
+        <animate attributeName="stop-color" values="#f472b6;#22d3ee;#a78bfa;#f472b6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#1f2a37" stroke-width="1"/>
+    </pattern>
+    <pattern id="perf" width="40" height="26" patternUnits="userSpaceOnUse">
+      <rect x="10" y="6" width="20" height="14" rx="3" fill="#05070b"/>
+    </pattern>
+    <clipPath id="frame"><rect x="0" y="26" width="1000" height="248"/></clipPath>
+  </defs>
+  <style>
+    .t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+    .strip{animation:roll 6s linear infinite}
+    @keyframes roll{from{transform:translateX(0)}to{transform:translateX(-40px)}}
+    .rec{animation:blink 1.2s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    .l1,.l2,.l3{opacity:0;animation:in 9s ease-out infinite}
+    .l2{animation-delay:.6s}.l3{animation-delay:1.2s}
+    @keyframes in{0%{opacity:0;transform:translateY(8px)}8%,88%{opacity:1;transform:none}100%{opacity:0}}
+    .scan{animation:scan 5s linear infinite}
+    @keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(300px)}}
+    .reel{animation:spin 6s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .orb{animation:float 7s ease-in-out infinite;transform-origin:800px 150px}
+    @keyframes float{50%{transform:translate(-30px,10px) scale(1.1)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.l1,.l2,.l3{opacity:1}}
+  </style>
+
+  <rect width="1000" height="300" fill="#05070b"/>
+  <!-- film strip edges -->
+  <rect x="0" y="0" width="1000" height="26" fill="#161b22"/>
+  <rect x="0" y="274" width="1000" height="26" fill="#161b22"/>
+  <g class="strip"><rect x="0" y="0" width="1040" height="26" fill="url(#perf)"/></g>
+  <g class="strip"><rect x="0" y="274" width="1040" height="26" fill="url(#perf)"/></g>
+
+  <!-- frame -->
+  <g clip-path="url(#frame)">
+    <rect x="0" y="26" width="1000" height="248" fill="#0b0f15"/>
+    <rect x="0" y="26" width="1000" height="248" fill="url(#grid)"/>
+    <circle class="orb" cx="800" cy="150" r="190" fill="url(#glow)"/>
+    <rect class="scan" x="0" y="0" width="1000" height="36" fill="#22d3ee" opacity="0.05"/>
+  </g>
+  <rect x="0.5" y="26.5" width="999" height="247" fill="none" stroke="#1f2a37"/>
+
+  <!-- spinning film reel -->
+  <g transform="translate(820,150)">
+    <g class="reel">
+      <circle r="78" fill="#0d1117" stroke="#30363d" stroke-width="3"/>
+      <circle r="78" fill="none" stroke="#22d3ee" stroke-opacity=".35" stroke-width="1"/>
+      <circle r="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+      <circle r="4" fill="#22d3ee"/>
+      <g fill="#05070b" stroke="#30363d" stroke-width="1.5">
+        <circle cx="0" cy="-46" r="20"/><circle cx="40" cy="-23" r="20"/><circle cx="40" cy="23" r="20"/>
+        <circle cx="0" cy="46" r="20"/><circle cx="-40" cy="23" r="20"/><circle cx="-40" cy="-23" r="20"/>
+      </g>
+    </g>
+  </g>
+  <!-- HUD -->
+  <g class="m" font-size="13" fill="#8b949e">
+    <circle class="rec" cx="40" cy="52" r="5" fill="#f43f5e"/>
+    <text x="52" y="57" fill="#f43f5e" class="rec">REC</text>
+    <text x="960" y="57" text-anchor="end">SCENE 00 · INTRO</text>
+    <text x="40" y="244">NASHIK, IN</text>
+    <text x="960" y="244" text-anchor="end">github.com/preshitajadhav292-glitch</text>
+  </g>
+  <!-- corner marks -->
+  <g stroke="#30363d" stroke-width="2" fill="none">
+    <path d="M24 70V44h26"/><path d="M976 70V44h-26"/><path d="M24 230v26h26"/><path d="M976 230v26h-26"/>
+  </g>
+
+  <text x="60" y="140" class="t" font-size="58" font-weight="700" fill="url(#name)">Preshita Jadhav</text>
+  <g class="t" font-size="20">
+    <text class="l1" x="62" y="178" fill="#e6edf3">3rd-year Computer Engineering · KBTCOE, Nashik</text>
+    <text class="l2" x="62" y="207" fill="#22d3ee">Building toward DevOps &amp; Cloud engineering</text>
+    <text class="l3 m" x="62" y="234" font-size="15" fill="#8b949e">$ jenkins · github-actions · docker-compose · linux · python</text>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-label="my-resume Jenkins pipeline: git push, checkout, build PDF with Pandoc, archive, deploy to Netlify, email alert">
+  <style>
+    .t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+    .flow{stroke-dasharray:6 8;animation:dash 1s linear infinite}
+    @keyframes dash{to{stroke-dashoffset:-14}}
+    .dot{animation:move 6s linear infinite}
+    @keyframes move{0%{transform:translateX(0)}100%{transform:translateX(800px)}}
+    .s{animation:lit 6s linear infinite}
+    .s1{animation-delay:0s}.s2{animation-delay:1.2s}.s3{animation-delay:2.4s}.s4{animation-delay:3.6s}.s5{animation-delay:4.8s}
+    @keyframes lit{0%,4%{stroke:#30363d;fill:#0d1117}8%,30%{stroke:#22d3ee;fill:#0c2a33}40%,100%{stroke:#30363d;fill:#0d1117}}
+    .ok{opacity:0;animation:ok 6s linear infinite}
+    .o1{animation-delay:.4s}.o2{animation-delay:1.6s}.o3{animation-delay:2.8s}.o4{animation-delay:4s}.o5{animation-delay:5.2s}
+    @keyframes ok{0%{opacity:0}6%,80%{opacity:1}95%,100%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.ok{opacity:1}}
+  </style>
+  <rect width="1000" height="190" rx="14" fill="#0b0f15" stroke="#1f2a37"/>
+  <text x="32" y="38" class="m" font-size="13" fill="#a78bfa">SCENE 05 · PIPELINE</text>
+  <text x="968" y="38" text-anchor="end" class="t" font-size="14" fill="#8b949e">my-resume · Jenkinsfile, triggered by a GitHub webhook</text>
+
+  <line class="flow" x1="100" y1="110" x2="900" y2="110" stroke="#30363d" stroke-width="2"/>
+  <g class="dot"><circle cx="100" cy="110" r="6" fill="#22d3ee"/><circle cx="100" cy="110" r="14" fill="#22d3ee" opacity=".2"/></g>
+
+  <g class="t" font-size="15" text-anchor="middle">
+    <g transform="translate(100,0)">
+      <rect class="s s1" fill="#0d1117" stroke="#30363d" x="-62" y="84" width="124" height="52" rx="10" stroke-width="2"/>
+      <text y="108" fill="#e6edf3">git push</text><text y="126" class="m" font-size="11" fill="#8b949e">webhook</text>
+      <text class="ok o1" y="160" font-size="13" fill="#34d399">✓ triggered</text>
+    </g>
+    <g transform="translate(300,0)">
+      <rect class="s s2" fill="#0d1117" stroke="#30363d" x="-62" y="84" width="124" height="52" rx="10" stroke-width="2"/>
+      <text y="108" fill="#e6edf3">Checkout</text><text y="126" class="m" font-size="11" fill="#8b949e">checkout scm</text>
+      <text class="ok o2" y="160" font-size="13" fill="#34d399">✓ done</text>
+    </g>
+    <g transform="translate(500,0)">
+      <rect class="s s3" fill="#0d1117" stroke="#30363d" x="-62" y="84" width="124" height="52" rx="10" stroke-width="2"/>
+      <text y="108" fill="#e6edf3">Build PDF</text><text y="126" class="m" font-size="11" fill="#8b949e">pandoc + archive</text>
+      <text class="ok o3" y="160" font-size="13" fill="#34d399">✓ resume.pdf</text>
+    </g>
+    <g transform="translate(700,0)">
+      <rect class="s s4" fill="#0d1117" stroke="#30363d" x="-62" y="84" width="124" height="52" rx="10" stroke-width="2"/>
+      <text y="108" fill="#e6edf3">Deploy</text><text y="126" class="m" font-size="11" fill="#8b949e">netlify-cli</text>
+      <text class="ok o4" y="160" font-size="13" fill="#34d399">✓ live</text>
+    </g>
+    <g transform="translate(900,0)">
+      <rect class="s s5" fill="#0d1117" stroke="#30363d" x="-62" y="84" width="124" height="52" rx="10" stroke-width="2"/>
+      <text y="108" fill="#e6edf3">Notify</text><text y="126" class="m" font-size="11" fill="#8b949e">email-ext</text>
+      <text class="ok o5" y="160" font-size="13" fill="#34d399">✓ sent</text>
+    </g>
+  </g>
+</svg>
