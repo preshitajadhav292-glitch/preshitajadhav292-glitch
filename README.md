@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Preshita Jadhav — 3rd-year Computer Engineering at KBTCOE, Nashik, building toward DevOps and Cloud engineering" />
+  <img src="./assets/hero.svg" width="100%" alt="Preshita Jadhav, Computer Engineering student at KBTCOE, Nashik, building toward DevOps and Cloud Security" />
 </p>
 
 <p align="center">
