@@ -11,12 +11,15 @@
 
 I'm a third-year Computer Engineering student at K.B.T. College of Engineering, Nashik, working toward a career in DevOps and cloud security. I completed a three-month DevOps internship at deboistech IT Solutions, building Jenkins pipelines and containerising applications with Docker. I also build software for local businesses.
 
-**Open to opportunities** in Nashik, Pune, Mumbai or remote.
+**Seeking a DevOps or cloud internship** in Nashik, Pune, Mumbai or remote.
 
 ## Projects
 
 <p align="center">
   <a href="https://github.com/preshitajadhav292-glitch/cloud-cost-guard"><img src="./assets/card-cloud-cost-guard.svg" width="100%" alt="Cloud Cost Guard (in development): finds AWS resources people pay for but do not use, and shows the waste in rupees. AWS, FastAPI, PostgreSQL, React, Docker, Jenkins, GitHub Actions." /></a>
+</p>
+<p align="center">
+  <a href="https://vybe-seven-pi.vercel.app"><img src="./assets/card-vybee.svg" width="100%" alt="VYBEE: live web app for shared music rooms, where friends listen in sync, chat and match by taste. Next.js, TypeScript, Supabase, PostgreSQL, GitHub Actions. Opens the live app." /></a>
 </p>
 <p align="center">
   <a href="https://github.com/preshitajadhav292-glitch/lokraj-electrical"><img src="./assets/card-lokraj.svg" width="49%" alt="Lokraj Electrical: inventory and billing system for an electrical contractor. FastAPI, PostgreSQL, React, Docker Compose." /></a>
@@ -41,8 +44,8 @@ The pipeline I wrote for Cloud Cost Guard tests each change, builds a Docker ima
 |---|---|
 | **DevOps** | Docker, Docker Compose, Kubernetes, Jenkins, Linux, Git, Netlify |
 | **Monitoring** | Grafana, Loki |
-| **Backend** | Python, FastAPI, PostgreSQL |
-| **Frontend** | JavaScript, React, Vite, HTML/CSS |
+| **Backend** | Python, FastAPI, PostgreSQL, Supabase |
+| **Frontend** | JavaScript, TypeScript, React, Next.js, Vite, HTML/CSS |
 | **Currently learning** | AWS, GitHub Actions |
 
 **Certification:** Introduction to Kubernetes (LFS158), The Linux Foundation, December 2026
