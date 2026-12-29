@@ -1,51 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-label="my-resume Jenkins pipeline: git push, checkout, build PDF with Pandoc, archive, deploy to Netlify, email alert">
-  <style>
-    .t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
-    .m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
-    .flow{stroke-dasharray:6 8;animation:dash 1s linear infinite}
-    @keyframes dash{to{stroke-dashoffset:-14}}
-    .dot{animation:move 6s linear infinite}
-    @keyframes move{0%{transform:translateX(0)}100%{transform:translateX(800px)}}
-    .s{animation:lit 6s linear infinite}
-    .s1{animation-delay:0s}.s2{animation-delay:1.2s}.s3{animation-delay:2.4s}.s4{animation-delay:3.6s}.s5{animation-delay:4.8s}
-    @keyframes lit{0%,4%{stroke:#30363d;fill:#0d1117}8%,30%{stroke:#22d3ee;fill:#0c2a33}40%,100%{stroke:#30363d;fill:#0d1117}}
-    .ok{opacity:0;animation:ok 6s linear infinite}
-    .o1{animation-delay:.4s}.o2{animation-delay:1.6s}.o3{animation-delay:2.8s}.o4{animation-delay:4s}.o5{animation-delay:5.2s}
-    @keyframes ok{0%{opacity:0}6%,80%{opacity:1}95%,100%{opacity:0}}
-    @media (prefers-reduced-motion:reduce){*{animation:none!important}.ok{opacity:1}}
-  </style>
-  <rect width="1000" height="190" rx="14" fill="#0b0f15" stroke="#1f2a37"/>
-  <text x="32" y="38" class="m" font-size="13" fill="#a78bfa">SCENE 05 · PIPELINE</text>
-  <text x="968" y="38" text-anchor="end" class="t" font-size="14" fill="#8b949e">my-resume · Jenkinsfile, triggered by a GitHub webhook</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="182" viewBox="0 0 1000 182" role="img" aria-label="Cloud Cost Guard pipeline: push to main, test, build, migrate, deploy, and roll back if the health check fails">
+<style>.s{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}</style>
+<rect x=".75" y=".75" width="998.5" height="180.5" rx="12" fill="#080d12" stroke="#1f3a35" stroke-width="1.5"/>
+<text x="32" y="38" class="m" font-size="12" fill="#34d399" letter-spacing="1.5">CLOUD COST GUARD · JENKINSFILE</text>
+<rect x="32" y="60" width="141" height="96" rx="8" fill="#111b22" stroke="#10b981" /><text x="46" y="88" class="s" font-size="15" fill="#f1f5f9" font-weight="600">Push to main</text>
+<text x="46" y="113" class="s" font-size="12.5" fill="#94a3b8" >Jenkins checks</text>
+<text x="46" y="131" class="s" font-size="12.5" fill="#94a3b8" >every 5 minutes</text>
+<path d="M177 108h9m-4 -4l4 4l-4 4" fill="none" stroke="#94a3b8" stroke-width="1.5"/><rect x="191" y="60" width="141" height="96" rx="8" fill="#111b22" stroke="#10b981" /><text x="205" y="88" class="s" font-size="15" fill="#f1f5f9" font-weight="600">Test</text>
+<text x="205" y="113" class="s" font-size="12.5" fill="#94a3b8" >backend tests,</text>
+<text x="205" y="131" class="s" font-size="12.5" fill="#94a3b8" >website build</text>
+<path d="M336 108h9m-4 -4l4 4l-4 4" fill="none" stroke="#94a3b8" stroke-width="1.5"/><rect x="350" y="60" width="141" height="96" rx="8" fill="#111b22" stroke="#10b981" /><text x="364" y="88" class="s" font-size="15" fill="#f1f5f9" font-weight="600">Build</text>
+<text x="364" y="113" class="s" font-size="12.5" fill="#94a3b8" >Docker image</text>
+<text x="364" y="131" class="s" font-size="12.5" fill="#94a3b8" >to GHCR</text>
+<path d="M495 108h9m-4 -4l4 4l-4 4" fill="none" stroke="#94a3b8" stroke-width="1.5"/><rect x="509" y="60" width="141" height="96" rx="8" fill="#111b22" stroke="#10b981" /><text x="523" y="88" class="s" font-size="15" fill="#f1f5f9" font-weight="600">Migrate</text>
+<text x="523" y="113" class="s" font-size="12.5" fill="#94a3b8" >Alembic updates</text>
+<text x="523" y="131" class="s" font-size="12.5" fill="#94a3b8" >the database</text>
+<path d="M654 108h9m-4 -4l4 4l-4 4" fill="none" stroke="#94a3b8" stroke-width="1.5"/><rect x="668" y="60" width="141" height="96" rx="8" fill="#111b22" stroke="#10b981" /><text x="682" y="88" class="s" font-size="15" fill="#f1f5f9" font-weight="600">Deploy</text>
+<text x="682" y="113" class="s" font-size="12.5" fill="#94a3b8" >Render, then a</text>
+<text x="682" y="131" class="s" font-size="12.5" fill="#94a3b8" >health check</text>
+<path d="M813 108h9m-4 -4l4 4l-4 4" fill="none" stroke="#94a3b8" stroke-width="1.5"/><rect x="827" y="60" width="141" height="96" rx="8" fill="#111b22" stroke="#64748b" stroke-dasharray='5 4'/><text x="841" y="88" class="s" font-size="15" fill="#f1f5f9" font-weight="600">Roll back</text>
+<text x="841" y="113" class="s" font-size="12.5" fill="#94a3b8" >old version returns</text>
+<text x="841" y="131" class="s" font-size="12.5" fill="#94a3b8" >if the check fails</text>
 
-  <line class="flow" x1="100" y1="110" x2="900" y2="110" stroke="#30363d" stroke-width="2"/>
-  <g class="dot"><circle cx="100" cy="110" r="6" fill="#22d3ee"/><circle cx="100" cy="110" r="14" fill="#22d3ee" opacity=".2"/></g>
-
-  <g class="t" font-size="15" text-anchor="middle">
-    <g transform="translate(100,0)">
-      <rect class="s s1" fill="#0d1117" stroke="#30363d" x="-62" y="84" width="124" height="52" rx="10" stroke-width="2"/>
-      <text y="108" fill="#e6edf3">git push</text><text y="126" class="m" font-size="11" fill="#8b949e">webhook</text>
-      <text class="ok o1" y="160" font-size="13" fill="#34d399">✓ triggered</text>
-    </g>
-    <g transform="translate(300,0)">
-      <rect class="s s2" fill="#0d1117" stroke="#30363d" x="-62" y="84" width="124" height="52" rx="10" stroke-width="2"/>
-      <text y="108" fill="#e6edf3">Checkout</text><text y="126" class="m" font-size="11" fill="#8b949e">checkout scm</text>
-      <text class="ok o2" y="160" font-size="13" fill="#34d399">✓ done</text>
-    </g>
-    <g transform="translate(500,0)">
-      <rect class="s s3" fill="#0d1117" stroke="#30363d" x="-62" y="84" width="124" height="52" rx="10" stroke-width="2"/>
-      <text y="108" fill="#e6edf3">Build PDF</text><text y="126" class="m" font-size="11" fill="#8b949e">pandoc + archive</text>
-      <text class="ok o3" y="160" font-size="13" fill="#34d399">✓ resume.pdf</text>
-    </g>
-    <g transform="translate(700,0)">
-      <rect class="s s4" fill="#0d1117" stroke="#30363d" x="-62" y="84" width="124" height="52" rx="10" stroke-width="2"/>
-      <text y="108" fill="#e6edf3">Deploy</text><text y="126" class="m" font-size="11" fill="#8b949e">netlify-cli</text>
-      <text class="ok o4" y="160" font-size="13" fill="#34d399">✓ live</text>
-    </g>
-    <g transform="translate(900,0)">
-      <rect class="s s5" fill="#0d1117" stroke="#30363d" x="-62" y="84" width="124" height="52" rx="10" stroke-width="2"/>
-      <text y="108" fill="#e6edf3">Notify</text><text y="126" class="m" font-size="11" fill="#8b949e">email-ext</text>
-      <text class="ok o5" y="160" font-size="13" fill="#34d399">✓ sent</text>
-    </g>
-  </g>
 </svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="226" viewBox="0 0 1000 226" role="img" aria-label="Cloud Cost Guard: finds unused AWS resources and shows the waste in rupees. In development.">
+<style>.s{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}</style>
+<rect x=".75" y=".75" width="998.5" height="224.5" rx="12" fill="#080d12" stroke="#1f3a35" stroke-width="1.5"/>
+<text x="36" y="42" class="m" font-size="12" fill="#34d399" letter-spacing="1.5">FEATURED · IN DEVELOPMENT</text>
+<text x="36" y="86" class="s" font-size="32" fill="#f1f5f9" font-weight="700">Cloud Cost Guard</text>
+<text x="36" y="120" class="s" font-size="17" fill="#cbd5e1" >Finds AWS resources that students and small startups</text>
+<text x="36" y="144" class="s" font-size="17" fill="#cbd5e1" >pay for but do not use, and shows the waste in rupees.</text>
+<g transform="translate(36,172)"><rect width="42" height="26" rx="6" fill="#111b22" stroke="#24323c"/><text x="21.0" y="17.5" text-anchor="middle" class="m" font-size="11" fill="#cbd5e1">AWS</text></g><g transform="translate(86,172)"><rect width="69" height="26" rx="6" fill="#111b22" stroke="#24323c"/><text x="34.5" y="17.5" text-anchor="middle" class="m" font-size="11" fill="#cbd5e1">FastAPI</text></g><g transform="translate(163,172)"><rect width="89" height="26" rx="6" fill="#111b22" stroke="#24323c"/><text x="44.5" y="17.5" text-anchor="middle" class="m" font-size="11" fill="#cbd5e1">PostgreSQL</text></g><g transform="translate(260,172)"><rect width="56" height="26" rx="6" fill="#111b22" stroke="#24323c"/><text x="28.0" y="17.5" text-anchor="middle" class="m" font-size="11" fill="#cbd5e1">React</text></g><g transform="translate(324,172)"><rect width="62" height="26" rx="6" fill="#111b22" stroke="#24323c"/><text x="31.0" y="17.5" text-anchor="middle" class="m" font-size="11" fill="#cbd5e1">Docker</text></g><g transform="translate(394,172)"><rect width="69" height="26" rx="6" fill="#111b22" stroke="#24323c"/><text x="34.5" y="17.5" text-anchor="middle" class="m" font-size="11" fill="#cbd5e1">Jenkins</text></g><g transform="translate(471,172)"><rect width="116" height="26" rx="6" fill="#111b22" stroke="#24323c"/><text x="58.0" y="17.5" text-anchor="middle" class="m" font-size="11" fill="#cbd5e1">GitHub Actions</text></g><path d="M650 36V198" stroke="#1f3a35"/><text x="680" y="58" class="s" font-size="16" fill="#f1f5f9" font-weight="600">Scans</text>
+<text x="680" y="79" class="s" font-size="14" fill="#94a3b8" >servers, disks, IP addresses, snapshots</text>
+<text x="680" y="114" class="s" font-size="16" fill="#f1f5f9" font-weight="600">Cleans up</text>
+<text x="680" y="135" class="s" font-size="14" fill="#94a3b8" >only after the user approves</text>
+<text x="680" y="170" class="s" font-size="16" fill="#f1f5f9" font-weight="600">Tested</text>
+<text x="680" y="191" class="s" font-size="14" fill="#94a3b8" >117 automated backend tests</text>
+
+</svg>
