@@ -20,6 +20,7 @@ I'm a third-year Computer Engineering student at K.B.T. College of Engineering, 
 </p>
 <p align="center">
   <a href="https://vybe-seven-pi.vercel.app"><img src="./assets/card-vybee.svg" width="100%" alt="VYBEE: live web app for shared music rooms, where friends listen in sync, chat and match by taste. Next.js, TypeScript, Supabase, PostgreSQL, GitHub Actions. Opens the live app." /></a>
+  <br /><b>VYBEE:</b> <a href="https://vybe-seven-pi.vercel.app">Live app</a> · <a href="https://github.com/preshitajadhav292-glitch/vybe">Source code</a>
 </p>
 <p align="center">
   <a href="https://github.com/preshitajadhav292-glitch/lokraj-electrical"><img src="./assets/card-lokraj.svg" width="49%" alt="Lokraj Electrical: inventory and billing system for an electrical contractor. FastAPI, PostgreSQL, React, Docker Compose." /></a>
